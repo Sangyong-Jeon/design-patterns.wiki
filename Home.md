@@ -1,1 +1,1 @@
-Welcome to the design-patterns wiki!
+- [전략패턴](https://github.com/Sangyong-Jeon/design-patterns/wiki/strategy-pattern(전략-패턴))
