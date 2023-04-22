@@ -1,4 +1,4 @@
-\* [블로그](https://ssdragon.tistory.com/140)에 작성함
+> [블로그](https://ssdragon.tistory.com/140)에 작성함
 
 <br>
 
