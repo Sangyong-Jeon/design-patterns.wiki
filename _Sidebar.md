@@ -1,3 +1,3 @@
 - [전략패턴](https://github.com/Sangyong-Jeon/design-patterns/wiki/strategy-pattern(전략-패턴))
 - [옵저버패턴](https://github.com/Sangyong-Jeon/design-patterns/wiki/옵저버-패턴)
-- [데코레이터패턴](https://github.com/Sangyong-Jeon/design-patterns/wiki/데코레이터패턴)
+- [데코레이터패턴](https://github.com/Sangyong-Jeon/design-patterns/wiki/decorator-pattern(데코레이터-패턴))
